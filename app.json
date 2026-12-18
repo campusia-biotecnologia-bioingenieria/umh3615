@@ -1,0 +1,141 @@
+{
+  "slug": "umh3615",
+  "name": "umh3615",
+  "tagline": "Actividad investigadora y su financiación (UMH 3615)",
+  "description": "Ocho laboratorios con un proyecto ficticio (HidroPep), práctica de comunicación y editor de propuestas para Actividad investigadora y su financiación. Máster Universitario en Biotecnología y Bioingeniería de la UMH.",
+  "eyebrow": "UMH 3615 · Máster Universitario en Biotecnología y Bioingeniería",
+  "h1": "De la poyata *a la convocatoria, la patente y la empresa*",
+  "lede": "Ocho laboratorios, práctica de comunicación y tu propia propuesta.",
+  "logo_icon": "flask",
+  "ia": true,
+  "lang": "es",
+  "langs": [
+    "es",
+    "en",
+    "pt"
+  ],
+  "modules": [
+    "00-utils",
+    "10-persist",
+    "20-providers",
+    "30-verify",
+    "60-nav",
+    "65-i18n",
+    "70-report"
+  ],
+  "app_js": [
+    "curriculum.js",
+    "labs.js",
+    "nucleo.js",
+    "retos.js",
+    "app.js",
+    "sims.js",
+    "extras.js",
+    "inicio.js"
+  ],
+  "i18n": {
+    "en": {
+      "title": "umh3615 · Research activities and funding"
+    },
+    "pt": {
+      "title": "umh3615 · Atividade de investigação e o seu financiamento"
+    }
+  },
+  "authors": [
+    {
+      "name": "Fernando Borrás Rocher",
+      "orcid": "0000-0002-5519-4573",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Laura Marroquí Esclapez",
+      "orcid": "0000-0003-2931-9317",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Piedad Nieves de Aza Moya",
+      "orcid": "0000-0001-9316-4407",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Pablo Andrés Velásquez Castillo",
+      "orcid": "0000-0002-5142-4992",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Isabel Devesa Giner",
+      "orcid": "0000-0003-0922-453X",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Cristina Soto Sánchez",
+      "orcid": "0000-0003-4447-5967",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Antonio Ferrer-Montiel",
+      "orcid": "0000-0002-2973-6607",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Luis Pérez García-Estañ",
+      "orcid": "0000-0003-4078-8763",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Pedro Zapater Hernández",
+      "orcid": "0000-0001-7927-858X",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "José Luis Micol Molina",
+      "orcid": "0000-0002-0396-1750",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Cristina Ripoll Orts",
+      "orcid": "0000-0003-0935-8722",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Ana Belén Ropero Lara",
+      "orcid": "0000-0002-6503-7598",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Francisco Javier Gómez Pérez",
+      "orcid": "",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Enrique Roche Collado",
+      "orcid": "",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Sara Jover Gil",
+      "orcid": "0000-0002-0055-8843",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Gregorio Joaquín Fernández Ballester",
+      "orcid": "0000-0002-5412-8611",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "María Rosa Ponce Molet",
+      "orcid": "0000-0003-0770-4230",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Enrique Barrajón Catalán",
+      "orcid": "0000-0001-8113-0795",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    },
+    {
+      "name": "Ángela Sastre Santos",
+      "orcid": "0000-0002-8835-2486",
+      "affiliation": "Universidad Miguel Hernández de Elche"
+    }
+  ]
+}
